@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\Driver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|solutionrelative:ContainerClasses\\Driver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeStep.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|solutionrelative:ContainerClasses\\RecipeStep.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeBook.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|solutionrelative:ContainerClasses\\RecipeBook.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\Recipe.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|solutionrelative:ContainerClasses\\Recipe.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeStep.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|solutionrelative:ContainerClasses\\RecipeStep.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeBook.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|solutionrelative:ContainerClasses\\RecipeBook.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\Recipe.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B93E53D7-6542-4A27-A903-012322524BC3}|ContainerClasses\\ContainerClasses.vcxproj|solutionrelative:ContainerClasses\\Recipe.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Recipe.cpp",
+              "DocumentMoniker": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\Recipe.cpp",
+              "RelativeDocumentMoniker": "ContainerClasses\\Recipe.cpp",
+              "ToolTip": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\Recipe.cpp",
+              "RelativeToolTip": "ContainerClasses\\Recipe.cpp",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAAEYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-05T21:47:28.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RecipeBook.h",
+              "DocumentMoniker": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeBook.h",
+              "RelativeDocumentMoniker": "ContainerClasses\\RecipeBook.h",
+              "ToolTip": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeBook.h",
+              "RelativeToolTip": "ContainerClasses\\RecipeBook.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-04-05T21:59:28.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RecipeBook.cpp",
+              "DocumentMoniker": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeBook.cpp",
+              "RelativeDocumentMoniker": "ContainerClasses\\RecipeBook.cpp",
+              "ToolTip": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeBook.cpp",
+              "RelativeToolTip": "ContainerClasses\\RecipeBook.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-05T21:59:54.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Driver.cpp",
+              "DocumentMoniker": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\Driver.cpp",
+              "RelativeDocumentMoniker": "ContainerClasses\\Driver.cpp",
+              "ToolTip": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\Driver.cpp",
+              "RelativeToolTip": "ContainerClasses\\Driver.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC0AAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-05T22:02:42.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Recipe.h",
+              "DocumentMoniker": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\Recipe.h",
+              "RelativeDocumentMoniker": "ContainerClasses\\Recipe.h",
+              "ToolTip": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\Recipe.h",
+              "RelativeToolTip": "ContainerClasses\\Recipe.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAABPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-04-05T21:45:36.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RecipeStep.cpp",
+              "DocumentMoniker": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeStep.cpp",
+              "RelativeDocumentMoniker": "ContainerClasses\\RecipeStep.cpp",
+              "ToolTip": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeStep.cpp",
+              "RelativeToolTip": "ContainerClasses\\RecipeStep.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-05T21:44:30.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RecipeStep.h",
+              "DocumentMoniker": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeStep.h",
+              "RelativeDocumentMoniker": "ContainerClasses\\RecipeStep.h",
+              "ToolTip": "C:\\Users\\amker\\Downloads\\FSU\\Spring 2024\\COP 3330\\ContainerClasses\\ContainerClasses\\RecipeStep.h",
+              "RelativeToolTip": "ContainerClasses\\RecipeStep.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-04-05T21:43:21.2Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
